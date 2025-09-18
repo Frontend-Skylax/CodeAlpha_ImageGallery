@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Image Gallery</h1>
+    <div class="filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="nature">Nature</button>
+      <button class="filter-btn" data-category="architecture">Fine Arts</button>
+      <button class="filter-btn" data-category="people">People</button>
+    </div>
+  </header>
+
+  <main class="gallery" id="gallery">
+    <img src="assets/images/Wild Life/009cd10c-2b1b-418a-ac6a-9754199e268f.jpg" alt="Sunny Mountains"
+      data-category="nature">
+    <img src="assets/images/Smiles/440d52d7-a540-43fc-b85c-33fcb03b4eb3.jpg" alt="Group of Friends"
+      data-category="people">
+    <img src="assets/images/Wild Life/Elephant's.jpg" alt="Sunny Mountains" data-category="nature">
+    <img src="assets/images/Fine arts/Bohemian Art Bliss.jpg" alt="Sunny Mountains" data-category="architecture">
+    <img src="assets/images/Fashion/African Men Clothing,dashiki, Senator Wear, Grooms….jpg" alt="Sunny Mountains"
+      data-category="people">
+    <img src="assets/images/Fine arts/22188a4f-0c54-40fa-9ba2-e91dff1e73ae.jpg" alt="City Skyline"
+      data-category="architecture">
+    <img src="assets/images/Wild Life/Zebras African sunset Check more at….jpg" alt="Sunny Mountains"
+      data-category="nature">
+    <img src="assets/images/Fashion/Neckline_ Shawl Lapel Material_ Polyester….jpg" alt="Sunny Mountains"
+      data-category="people">
+    <img src="assets/images/Wild Life/400e161b-3fee-4d6d-adbe-a38b0d155416.jpg" alt="Sunny Mountains"
+      data-category="nature">
+    <img src="assets/images/Fine arts/38490f46-0717-4dc1-b5ea-26c998ab3eed.jpg" alt="City Skyline"
+      data-category="architecture">
+    <img src="assets/images/Wild Life/678b9b94-f9db-4f36-a3d0-5501fa40fb28.jpg" alt="Sunny Mountains"
+      data-category="nature">
+    <img src="assets/images/Fine arts/445da700-1ebd-4c44-9aba-c4829f48070a.jpg" alt="City Skyline"
+      data-category="architecture">
+    <img src="assets/images/Wild Life/7e5562e1-b164-4a0c-943f-ad2663add5e3.jpg" alt="Sunny Mountains"
+      data-category="nature">
+    <img src="assets/images/Smiles/Smile sweatshirt laughing standing_  _ premium….jpg" alt="Group of Friends"
+      data-category="people">
+    <img src="assets/images/Fine arts/87eef9e4-a5c3-4c51-9463-4e2a15658eb9.jpg" alt="City Skyline"
+      data-category="architecture">
+    <img src="assets/images/Smiles/0203d975-dc1a-4610-947a-bad29c3c21b0.jpg" alt="Group of Friends"
+      data-category="people">
+    <img src="assets/images/Fine arts/Ira Tsantekidou.jpg" alt="City Skyline" data-category="architecture">
+    <img src="assets/images/Smiles/worth the smile😍💯  muse_ @purityannastacia….jpg" alt="Group of Friends"
+      data-category="people">
+    <img src="assets/images/Wild Life/87d03f1d-ad6b-4146-8a2b-6d382c9a25e5.jpg" alt="Sunny Mountains"
+      data-category="nature">
+    <img src="assets/images/Smiles/5cc989b3-1c5a-4e16-a725-ac6dc384af64.jpg" alt="Group of Friends"
+      data-category="people">
+  </main>
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <span id="closeBtn" class="close">&times;</span>
+    <img class="modal-content" id="modalImg" alt="Expanded view">
+    <div id="caption"></div>
+    <button id="prevBtn" class="nav">&#10094;</button>
+    <button id="nextBtn" class="nav">&#10095;</button>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
